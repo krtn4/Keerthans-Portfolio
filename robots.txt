@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keerthans-portfolio.vercel.app/sitemap.xml

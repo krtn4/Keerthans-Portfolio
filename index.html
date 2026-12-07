@@ -3,225 +3,756 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Keerthan Portfolio</title>
-<link rel="stylesheet" href="style.css">
+<title>Keerthan — Database Administrator, SQL Developer, Data Analyst &amp; Data Engineer</title>
+<meta name="description" content="Keerthan is a Database Administrator, SQL Developer, Data Analyst and Data Engineer with 2+ years running production PostgreSQL databases for international government and enterprise systems — PL/pgSQL, query optimization, backup &amp; recovery, ETL pipelines, data warehousing and analytics. Based in Mangaluru, India.">
+<meta name="keywords" content="Keerthan, Database Administrator, DBA, SQL Developer, PostgreSQL, PL/pgSQL, Data Analyst, Data Engineer, Query Optimization, ETL, Apache Airflow, PySpark, BigQuery, Data Warehousing, Power BI, Pandas, Portfolio">
+<meta name="author" content="Keerthan">
+<meta name="theme-color" content="#05070D">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://keerthans-portfolio.vercel.app/">
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keerthans-portfolio.vercel.app/">
+<meta property="og:title" content="Keerthan — Turning Data Into Intelligence">
+<meta property="og:description" content="Database Administrator · SQL Developer · Data Analyst · Data Engineer. PostgreSQL, query optimization, ETL pipelines, data warehousing and analytics.">
+<meta property="og:image" content="https://keerthans-portfolio.vercel.app/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Keerthan — Turning Data Into Intelligence">
+<meta name="twitter:description" content="Database Administrator · SQL Developer · Data Analyst · Data Engineer.">
+<meta name="twitter:image" content="https://keerthans-portfolio.vercel.app/images/og-image.png">
+
+<link rel="icon" href="favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Keerthan",
+  "url": "https://keerthans-portfolio.vercel.app/",
+  "image": "https://keerthans-portfolio.vercel.app/images/keerthan-portrait.webp",
+  "jobTitle": "Technical Analyst (Database Developer)",
+  "description": "Database Administrator, SQL Developer, Data Analyst and Data Engineer specialising in PostgreSQL, PL/pgSQL, query optimization, backup and recovery, ETL pipelines, data warehousing and analytics.",
+  "worksFor": { "@type": "Organization", "name": "Prasanna Technologies Pvt Ltd" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Canara Engineering College, Mangalore" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Mangaluru", "addressRegion": "Karnataka", "addressCountry": "IN" },
+  "email": "mailto:keerthansalian4@gmail.com",
+  "knowsAbout": ["Database Administration", "PostgreSQL", "SQL", "PL/pgSQL", "Query Optimization", "Backup and Recovery", "Data Modelling", "Data Analysis", "Power BI", "Pandas", "Python", "ETL", "Apache Airflow", "PySpark", "BigQuery", "Data Warehousing"],
+  "sameAs": [
+    "https://github.com/krtn4",
+    "https://www.linkedin.com/in/keerthan-salian-06236b21b/"
+  ]
+}
+</script>
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+<div class="cursor-glow" aria-hidden="true"></div>
 
-<!-- Navbar -->
+<!-- ============================== NAV ============================== -->
+<header class="nav" id="nav">
+  <nav class="nav__inner container" aria-label="Primary">
+    <a class="brand" href="#home" aria-label="Keerthan — back to top">
+      <img class="brand__avatar" src="images/avatar-sm.webp" alt="" width="96" height="96">
+      <span class="brand__text">keerthan<span class="brand__dot">.</span><span class="brand__ext">sql</span></span>
+    </a>
 
-<header>
-    <nav class="navbar">
-        <h2 class="logo">Keerthan</h2>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="#home">Home</a></li>
+      <li><a class="nav__link" href="#experience">Experience</a></li>
+      <li><a class="nav__link" href="#about">About</a></li>
+      <li><a class="nav__link" href="#skills">Skills</a></li>
+      <li><a class="nav__link" href="#sql">SQL Expertise</a></li>
+      <li><a class="nav__link" href="#data-engineering">Data Engineering</a></li>
+      <li><a class="nav__link" href="#projects">Projects</a></li>
+      <li><a class="nav__link" href="#contact">Contact</a></li>
+      <li class="nav__indicator" aria-hidden="true"></li>
+    </ul>
 
-        <div class="menu-toggle">☰</div>
+    <a class="btn btn--sm btn--outline nav__cta" href="resume/Keerthan_Resume_SD_DBA.pdf" download>
+      <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Resume
+    </a>
 
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#Projects">Projects</a></li>
-            <div class="theme-switch">
-            <input type="checkbox" id="darkmode-toggle">
-            <label for="darkmode-toggle">
-                <span class="sun">☀️</span>
-                <span class="moon">🌙</span>
-            </label>
-            </div>
-        </ul>
-    </nav>
+    <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span>
+    </button>
+  </nav>
 </header>
 
+<main id="main">
 
-<!-- Hero Section -->
-<section id="home" class="hero">
+<!-- ============================== HERO ============================== -->
+<section id="home" class="hero" aria-labelledby="hero-title">
+  <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__aurora" aria-hidden="true"><span></span><span></span><span></span></div>
 
-<div class="hero-text">
+  <div class="floaters" aria-hidden="true">
+    <span class="floater" style="--x:48%;--y:44%;--dur:9s" data-depth="0.6">SELECT *</span>
+    <span class="floater" style="--x:64%;--y:13%;--dur:11s" data-depth="0.3">WITH RECURSIVE</span>
+    <span class="floater floater--violet" style="--x:24%;--y:94%;--dur:12s" data-depth="0.8">OVER (PARTITION BY …)</span>
+    <span class="floater" style="--x:52%;--y:88%;--dur:10s" data-depth="0.5">CREATE INDEX</span>
+    <span class="floater floater--violet" style="--x:84%;--y:9%;--dur:13s" data-depth="0.4">EXPLAIN ANALYZE</span>
+    <span class="floater" style="--x:82%;--y:90%;--dur:9.5s" data-depth="0.7">LANGUAGE plpgsql</span>
+  </div>
 
-<h3>Hi,</h3>
-<h1>I'am <span>Keerthan</span></h1>
-<h2>Backend Developer</h2>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__id hero__eyebrow">
+        <span class="hero__avatar">
+          <img src="images/avatar.webp" alt="Illustrated avatar of Keerthan" width="320" height="320" fetchpriority="high">
+          <span class="hero__avatar-status" aria-hidden="true"></span>
+        </span>
+        <p class="eyebrow">
+          Database Administrator <span class="sep">·</span> SQL Developer <span class="sep">·</span> Data Analyst <span class="sep">·</span> Data Engineer
+        </p>
+      </div>
 
-<div class="hero-actions">
+      <h1 class="hero__title" id="hero-title">
+        <span class="line"><span class="word">Turning</span> <span class="word">Data</span> <span class="word">Into</span></span>
+        <span class="line"><span class="word grad-text">Intelligence.</span></span>
+      </h1>
 
-<a href="https://github.com/krtn4" target="_blank" class="social">
-<i class="fa-brands fa-github"></i>
-</a>
+      <p class="hero__sub">
+        I'm Keerthan — a Database Administrator, SQL Developer, Data Analyst and Data Engineer with 2+ years running,
+        tuning and building on production databases for international government and enterprise systems — from reliable
+        pipelines and warehouses to the analysis that drives decisions.
+      </p>
 
-<a href="https://www.linkedin.com/in/keerthan-salian-06236b21b/" target="_blank" class="social">
-<i class="fa-brands fa-linkedin"></i>
-</a>
+      <ul class="specialties" aria-label="Specialties">
+        <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Database Administration</li>
+        <li><i class="fa-solid fa-database" aria-hidden="true"></i> Advanced SQL &amp; Query Tuning</li>
+        <li><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Data Analysis &amp; BI</li>
+        <li><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> ETL &amp; Data Engineering</li>
+      </ul>
 
-<a href="resume/Keerthan_resume_backend_developer.pdf" download class="resume-btn">
-<i class="fa-solid fa-download"></i>
-Download CV
-</a>
+      <div class="hero__ctas">
+        <a class="btn btn--primary" href="#projects">
+          Explore My Work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+        <a class="btn btn--outline" href="resume/Keerthan_Resume_SD_DBA.pdf" download>
+          <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download Resume
+        </a>
+      </div>
 
-</div>
-
-</div>
-
-
-<div class="hero-image">
-
-    <div class="bg-shape">
-        <img src="images/mainpageimage.png" class="profile-img">
+      <a class="hero__contact link-underline" href="#contact">
+        <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Or just say hello
+      </a>
     </div>
 
-</div>
+    <div class="hero__visual" data-parallax="0.08">
+      <div class="console glass" aria-label="Animated SQL console demo" role="img">
+        <div class="console__bar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="console__title"><i class="fa-solid fa-terminal" aria-hidden="true"></i> analytics_db=# <span id="hero-file">revenue_by_region.sql</span></span>
+          <span class="console__badge">psql</span>
+        </div>
+        <pre class="console__code"><code id="hero-code"></code><span class="caret" aria-hidden="true"></span></pre>
+        <div class="console__result" id="hero-result" aria-hidden="true"></div>
+      </div>
 
+      <div class="mini-pipe glass" aria-hidden="true">
+        <div class="mini-pipe__node"><i class="fa-solid fa-server"></i><span>Source</span></div>
+        <div class="flow"><i></i><i></i><i></i></div>
+        <div class="mini-pipe__node"><i class="fa-solid fa-filter"></i><span>Transform</span></div>
+        <div class="flow"><i></i><i></i><i></i></div>
+        <div class="mini-pipe__node"><i class="fa-solid fa-warehouse"></i><span>Warehouse</span></div>
+        <div class="flow"><i></i><i></i><i></i></div>
+        <div class="mini-pipe__node mini-pipe__node--end"><i class="fa-solid fa-chart-line"></i><span>Insight</span></div>
+      </div>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#experience" aria-label="Scroll to Experience section">
+    <span class="scroll-cue__mouse" aria-hidden="true"></span>
+  </a>
 </section>
 
+<!-- ============================== EXPERIENCE ============================== -->
+<section id="experience" class="section experience" aria-labelledby="experience-title">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <p class="kicker">01 — Experience</p>
+      <h2 class="section-title" id="experience-title">Where I've been <span class="grad-text">engineering with data.</span></h2>
+    </header>
 
+    <ol class="timeline">
+      <li class="timeline__item" data-reveal>
+        <span class="timeline__dot timeline__dot--live" aria-hidden="true"></span>
+        <article class="timeline__card glass spot">
+          <header class="timeline__head">
+            <div>
+              <h3>Technical Analyst <span class="timeline__role">(Database Developer)</span></h3>
+              <p class="timeline__org"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Prasanna Technologies Pvt. Ltd.</p>
+            </div>
+            <span class="timeline__date">Jul 2024 — Present</span>
+          </header>
+          <ul class="timeline__list">
+            <li>Design, develop and maintain <strong>PostgreSQL database components</strong> for enterprise applications serving international customers.</li>
+            <li>Write and optimize complex SQL queries, <strong>PL/pgSQL functions, stored procedures, triggers and views</strong> that implement business rules at the database layer.</li>
+            <li>Diagnose slow queries using <strong>EXPLAIN ANALYZE and execution-plan analysis</strong>; apply indexing and query-rewrite strategies to improve production performance.</li>
+            <li>Build <strong>ETL workflows</strong> to extract, transform, validate and load operational data for reporting, dashboards and analytics.</li>
+            <li>Design <strong>relational data models</strong> and enforce data integrity through constraints, validation logic and reconciliation checks.</li>
+            <li>Support <strong>production releases and deployments</strong>, troubleshoot live database issues and deliver timely fixes with minimal disruption.</li>
+            <li>Collaborate with developers, testers and business stakeholders to deliver reliable database and backend changes.</li>
+          </ul>
+          <ul class="tags">
+            <li>PostgreSQL</li><li>PL/pgSQL</li><li>Database Administration</li><li>Query Optimization</li><li>ETL</li><li>Data Modelling</li><li>Reporting &amp; Analytics</li><li>Production Support</li>
+          </ul>
 
+          <p class="ide__label timeline__sub-label">International project experience</p>
+          <div class="engagements">
+            <section class="engagement">
+              <header class="engagement__head">
+                <span class="engagement__flag" aria-hidden="true"><i class="fa-solid fa-landmark"></i></span>
+                <div>
+                  <h4>Kurdistan Regional Government (KRG)</h4>
+                  <p>Database / PostgreSQL Developer</p>
+                </div>
+              </header>
+              <ul class="engagement__list">
+                <li>Contributed to the PostgreSQL database architecture and core database structures for a government platform.</li>
+                <li>Owned end-to-end database development for the <strong>Cluster Planning module</strong>, implementing complex business logic in PL/pgSQL.</li>
+                <li>Designed stored procedures, triggers and validation logic to support application workflows and protect data quality.</li>
+                <li>Built <strong>n8n workflows</strong> to automate frontend data-update processes.</li>
+                <li>Took part in <strong>weekly production deployments</strong> supporting mission-critical government operations.</li>
+              </ul>
+            </section>
+            <section class="engagement">
+              <header class="engagement__head">
+                <span class="engagement__flag engagement__flag--violet" aria-hidden="true"><i class="fa-solid fa-route"></i></span>
+                <div>
+                  <h4>Gas Malaysia Route Service (GMRS)</h4>
+                  <p>Database Developer</p>
+                </div>
+              </header>
+              <ul class="engagement__list">
+                <li>Developed database functions and business workflows for web and Android application modules.</li>
+                <li>Built SQL queries and database functions powering operational processes and backend APIs.</li>
+                <li>Created <strong>ETL workflows for reporting using Apache Airflow</strong>.</li>
+                <li>Improved query performance and database efficiency in production systems.</li>
+                <li>Managed YAML configuration alongside database functions as part of application delivery.</li>
+              </ul>
+            </section>
+          </div>
+        </article>
+      </li>
 
-<!-- About -->
-
-<section id="about" class="about">
-
-<h2 class="section-title">About</h2>
-
-<div class="about-container">
-
-<img src="images/aboutimg.jpeg" class="about-image">
-
-<div class="about-text">
-
-<h3>I'am Keerthan</h3>
-
-<p>
-Backend-focused software engineer with 1.6 year of industry experience developing data-driven
-backend systems using Python, PostgreSQL, and PL/pgSQL. Skilled in building scalable backend
-logic, designing optimized SQL queries, and developing data processing workflows for enterprise
-applications. Strong expertise in database design, API-driven systems, data transformation, and
-performance optimization. Passionate about building reliable backend services and data-intensive
-systems.
-</p>
-
-</div>
-
-</div>
-
+      <li class="timeline__item" data-reveal>
+        <span class="timeline__dot" aria-hidden="true"></span>
+        <article class="timeline__card glass spot">
+          <header class="timeline__head">
+            <div>
+              <h3>B.E. in Computer Science &amp; Engineering</h3>
+              <p class="timeline__org"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Canara Engineering College, Mangaluru</p>
+            </div>
+            <span class="timeline__date">2020 — 2024</span>
+          </header>
+        </article>
+      </li>
+    </ol>
+  </div>
 </section>
 
+<!-- ============================== ABOUT ============================== -->
+<section id="about" class="section about" aria-labelledby="about-title">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <p class="kicker">02 — About</p>
+      <h2 class="section-title" id="about-title">From database to dashboard. <span class="grad-text">Production-tested</span> end to end.</h2>
+    </header>
 
+    <div class="about__grid">
+      <figure class="about__photo" data-reveal>
+        <div class="photo-frame tilt">
+          <img src="images/keerthan-portrait.webp" alt="Portrait of Keerthan" width="720" height="771" loading="lazy" decoding="async">
+          <figcaption class="photo-frame__tag glass">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Mangaluru, India
+          </figcaption>
+        </div>
+      </figure>
 
-<!-- Skills -->
+      <div class="about__body">
+        <div class="about__text" data-reveal>
+          <p class="lead">
+            I'm a Database Administrator, SQL Developer, Data Analyst and Data Engineer who runs, tunes and builds on
+            production databases for international government and enterprise systems.
+          </p>
+          <p>
+            On the database side I handle administration, backup and recovery, migration, production releases and
+            live-issue troubleshooting, and write the PL/pgSQL functions, stored procedures and triggers that implement
+            business rules — tuned with execution-plan analysis. On the data side I build ETL pipelines with Apache Airflow,
+            n8n and PySpark, model warehouses in PostgreSQL and BigQuery, and analyse data with SQL, Pandas and Power BI.
+          </p>
+          <p>
+            I care about performance, reliability and clean database design — and about turning raw data into something
+            useful, trustworthy and accessible.
+          </p>
+        </div>
 
-<section id="skills" class="skills">
+        <ul class="stats" data-reveal data-stagger>
+          <li class="stat glass spot">
+            <span class="stat__value"><span id="exp-years" data-count="1.6" data-decimals="1">0</span><small>+ yrs</small></span>
+            <span class="stat__label">Industry experience <span class="muted">· since Jul 2024</span></span>
+          </li>
+          <li class="stat glass spot">
+            <span class="stat__value"><span data-count="2">0</span></span>
+            <span class="stat__label">International production projects <span class="muted">· KRG &amp; GMRS</span></span>
+          </li>
+          <li class="stat glass spot">
+            <span class="stat__value"><span data-count="4">0</span></span>
+            <span class="stat__label">Data disciplines <span class="muted">· DBA, SQL, analytics &amp; engineering</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
 
-<h2 class="section-title">Skills</h2>
-
-<div class="skill">
-
-<p>HTML</p>
-<div class="bar"><span style="width:95%"></span></div>
-
-<p>CSS</p>
-<div class="bar"><span style="width:85%"></span></div>
-
-<p>JavaScript</p>
-<div class="bar"><span style="width:65%"></span></div>
-
-<p>Python</p>
-<div class="bar"><span style="width:75%"></span></div>
-
-<p>SQL</p>
-<div class="bar"><span style="width:90%"></span></div>
-
-</div>
-
+    <ul class="strengths" data-reveal data-stagger aria-label="Core strengths">
+      <li class="strength glass spot"><i class="fa-solid fa-database" aria-hidden="true"></i><h3>Strong database fundamentals</h3><p>Relational data modelling, schema design, constraints and reconciliation checks.</p></li>
+      <li class="strength glass spot"><i class="fa-solid fa-code" aria-hidden="true"></i><h3>Advanced SQL development</h3><p>PL/pgSQL functions, stored procedures, triggers and views implementing business rules.</p></li>
+      <li class="strength glass spot"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><h3>Performance optimization</h3><p>EXPLAIN ANALYZE, indexing and query rewrites to speed up production workloads.</p></li>
+      <li class="strength glass spot"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><h3>Production reliability</h3><p>Weekly releases, live-issue troubleshooting, backup, recovery and migration.</p></li>
+      <li class="strength glass spot"><i class="fa-solid fa-shuffle" aria-hidden="true"></i><h3>Data engineering</h3><p>ETL pipelines with Apache Airflow, n8n and PySpark feeding PostgreSQL and BigQuery warehouses.</p></li>
+      <li class="strength glass spot"><i class="fa-solid fa-chart-column" aria-hidden="true"></i><h3>Data analysis &amp; BI</h3><p>Analytical SQL, Pandas and Power BI dashboards that turn data into decisions.</p></li>
+    </ul>
+  </div>
 </section>
 
+<!-- ============================== SKILLS ============================== -->
+<section id="skills" class="section skills" aria-labelledby="skills-title">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <p class="kicker">03 — Skills</p>
+      <h2 class="section-title" id="skills-title">A toolkit built on <span class="grad-text">SQL</span>, spanning the modern data stack.</h2>
+      <p class="section-sub">No percentage bars — just the tools I use in production across database administration, SQL development, analytics and data engineering.</p>
+    </header>
 
+    <div class="skills__grid" data-stagger>
+      <article class="skill-card skill-card--feature glass spot" data-reveal>
+        <div class="skill-card__head">
+          <span class="skill-card__icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+          <div>
+            <h3>Database Development</h3>
+            <p class="skill-card__meta">Core strength · PostgreSQL (advanced) in production</p>
+          </div>
+        </div>
+        <ul class="chips">
+          <li class="chip chip--pro">PostgreSQL</li>
+          <li class="chip chip--pro">Advanced SQL</li>
+          <li class="chip chip--pro">PL/pgSQL</li>
+          <li class="chip chip--pro">Stored Procedures</li>
+          <li class="chip chip--pro">Functions</li>
+          <li class="chip chip--pro">Triggers</li>
+          <li class="chip chip--pro">Views</li>
+          <li class="chip chip--pro">Window Functions &amp; CTEs</li>
+          <li class="chip chip--pro">Relational Data Modelling</li>
+          <li class="chip chip--pro">Schema Design</li>
+          <li class="chip chip--pro">Business Rule Implementation</li>
+          <li class="chip chip--pro">MySQL</li>
+        </ul>
+        <div class="skill-card__code" aria-hidden="true"><span class="tk-kw">SELECT</span> skill <span class="tk-kw">FROM</span> toolkit <span class="tk-kw">ORDER BY</span> depth <span class="tk-kw">DESC</span>;</div>
+      </article>
 
-<!-- Work -->
+      <article class="skill-card glass spot" data-reveal>
+        <div class="skill-card__head">
+          <span class="skill-card__icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+          <div>
+            <h3>SQL &amp; Programming</h3>
+            <p class="skill-card__meta">Languages</p>
+          </div>
+        </div>
+        <ul class="chips">
+          <li class="chip chip--pro">SQL</li>
+          <li class="chip chip--pro">PL/pgSQL</li>
+          <li class="chip chip--pro"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</li>
+          <li class="chip chip--pro"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</li>
+          <li class="chip chip--pro">YAML</li>
+        </ul>
+        <div class="skill-card__code" aria-hidden="true"><span class="tk-kw">for</span> row <span class="tk-kw">in</span> cursor.<span class="tk-fn">fetchall</span>(): <span class="tk-fn">transform</span>(row)</div>
+      </article>
 
-<section id="Projects">
+      <article class="skill-card glass spot" data-reveal>
+        <div class="skill-card__head">
+          <span class="skill-card__icon"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i></span>
+          <div>
+            <h3>Performance &amp; Tuning</h3>
+            <p class="skill-card__meta">Making production queries fast</p>
+          </div>
+        </div>
+        <ul class="chips">
+          <li class="chip chip--pro">Indexing Strategies</li>
+          <li class="chip chip--pro">EXPLAIN / EXPLAIN ANALYZE</li>
+          <li class="chip chip--pro">Execution Plan Analysis</li>
+          <li class="chip chip--pro">Query Optimization</li>
+          <li class="chip chip--pro">Performance Tuning</li>
+          <li class="chip chip--pro">Live Issue Troubleshooting</li>
+          <li class="chip chip--pro">Data Integrity &amp; Reconciliation</li>
+        </ul>
+      </article>
 
-<h2 class="section-title">Projects</h2>
+      <article class="skill-card glass spot" data-reveal>
+        <div class="skill-card__head">
+          <span class="skill-card__icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+          <div>
+            <h3>Database Administration</h3>
+            <p class="skill-card__meta">Keeping databases safe &amp; healthy</p>
+          </div>
+        </div>
+        <ul class="chips">
+          <li class="chip chip--pro">Users, Roles &amp; Privileges</li>
+          <li class="chip chip--pro">VACUUM · ANALYZE · Reindexing</li>
+          <li class="chip chip--pro">pg_stat_statements</li>
+          <li class="chip chip--pro">Slow Query Logs</li>
+          <li class="chip chip--pro">Security Hardening</li>
+          <li class="chip chip--pro">Capacity &amp; Storage Planning</li>
+          <li class="chip chip--pro">Replication &amp; High Availability</li>
+        </ul>
+      </article>
 
-<div class="work-grid">
+      <article class="skill-card glass spot" data-reveal>
+        <div class="skill-card__head">
+          <span class="skill-card__icon"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i></span>
+          <div>
+            <h3>Backup, Recovery &amp; Migration</h3>
+            <p class="skill-card__meta">Production-proven</p>
+          </div>
+        </div>
+        <ul class="chips">
+          <li class="chip chip--pro">pg_dump / pg_dumpall</li>
+          <li class="chip chip--pro">pg_basebackup</li>
+          <li class="chip chip--pro">pg_restore</li>
+          <li class="chip chip--pro">Point-in-Time Recovery (WAL)</li>
+          <li class="chip chip--pro">Backup Verification</li>
+          <li class="chip chip--pro">Schema &amp; Data Migration</li>
+          <li class="chip chip--pro">Version Upgrades</li>
+        </ul>
+      </article>
 
-<div class="project-card">
-<img src="images/Project1.png">
-<h3>Makeup Artist Booking Platform</h3>
+      <article class="skill-card glass spot" data-reveal>
+        <div class="skill-card__head">
+          <span class="skill-card__icon skill-card__icon--violet"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
+          <div>
+            <h3>Data Engineering</h3>
+            <p class="skill-card__meta">Pipelines, validation &amp; reporting</p>
+          </div>
+        </div>
+        <ul class="chips">
+          <li class="chip chip--pro">ETL Pipelines</li>
+          <li class="chip chip--pro">Apache Airflow</li>
+          <li class="chip chip--pro">n8n</li>
+          <li class="chip chip--pro">Data Validation</li>
+          <li class="chip chip--pro">Reporting</li>
+          <li class="chip chip--pro">PySpark</li>
+          <li class="chip chip--pro">BigQuery</li>
+          <li class="chip chip--pro">Data Warehousing</li>
+          <li class="chip chip--pro">Star Schema</li>
+        </ul>
+      </article>
 
-<div class="tech-stack">
+      <article class="skill-card glass spot" data-reveal>
+        <div class="skill-card__head">
+          <span class="skill-card__icon skill-card__icon--violet"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></span>
+          <div>
+            <h3>Data Analytics</h3>
+            <p class="skill-card__meta">From raw rows to answers</p>
+          </div>
+        </div>
+        <ul class="chips">
+          <li class="chip chip--pro">Analytical &amp; Reporting SQL</li>
+          <li class="chip chip--pro">KPIs &amp; Dashboards</li>
+          <li class="chip chip--pro">Pandas</li>
+          <li class="chip chip--pro">NumPy</li>
+          <li class="chip chip--pro">Exploratory Data Analysis</li>
+          <li class="chip chip--pro">Data Visualization</li>
+          <li class="chip chip--pro">Power BI</li>
+        </ul>
+      </article>
 
-<div class="tech-item">
-<img src="images/python.png">
-<span>Python</span>
-</div>
-
-<div class="tech-item">
-<img src="images/flask.png">
-<span>Flask</span>
-</div>
-
-<div class="tech-item">
-<img src="images/postgresql.jpg">
-<span>PostgreSQL</span>
-</div>
-
-</div>
-
-<div class="project-links">
-<a href="https://sushma-salian-makeup.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
-<a href="https://github.com/krtn4/sushma-salian" target="_blank" rel="noopener noreferrer">Code</a>
-</div>
-</div>
-
-<div class="project-card">
-<img src="images/Project2.png">
-<h3>Inventory Optimization System</h3>
-
-<div class="tech-stack">
-
-<div class="tech-item">
-<img src="images/nodejs.png">
-<span>NodeJS</span>
-</div>
-
-<div class="tech-item">
-<img src="images/react.png">
-<span>React</span>
-</div>
-
-<div class="tech-item">
-<img src="images/postgresql.jpg">
-<span>PostgreSQL</span>
-</div>
-
-</div>
-
-<div class="project-links">
-<div class="project-links">
-<a href="https://inventory-optimization-frontend.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
-<a href="https://github.com/krtn4/inventory-optimization-backend" target="_blank" rel="noopener noreferrer">Code</a>
-</div>
-</div>
-
-</div>
-
+      <article class="skill-card glass spot" data-reveal>
+        <div class="skill-card__head">
+          <span class="skill-card__icon"><i class="fa-solid fa-toolbox" aria-hidden="true"></i></span>
+          <div>
+            <h3>Tools &amp; Platforms</h3>
+            <p class="skill-card__meta">Delivery, ops &amp; the stack around the database</p>
+          </div>
+        </div>
+        <ul class="chips">
+          <li class="chip chip--pro"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</li>
+          <li class="chip chip--pro"><i class="fa-brands fa-linux" aria-hidden="true"></i> Linux</li>
+          <li class="chip chip--pro"><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker</li>
+          <li class="chip chip--pro">Postman</li>
+          <li class="chip chip--pro">REST APIs</li>
+          <li class="chip chip--pro">Production Deployments</li>
+          <li class="chip chip--pro">Flask</li>
+          <li class="chip chip--pro"><i class="fa-brands fa-node-js" aria-hidden="true"></i> Node.js</li>
+          <li class="chip chip--pro"><i class="fa-brands fa-react" aria-hidden="true"></i> React</li>
+        </ul>
+      </article>
+    </div>
+  </div>
 </section>
 
+<!-- ============================== SQL SHOWCASE ============================== -->
+<section id="sql" class="section sql" aria-labelledby="sql-title">
+  <div class="container">
+    <header class="section-head section-head--center" data-reveal>
+      <p class="kicker">04 — Signature</p>
+      <h2 class="section-title" id="sql-title">SQL Is More Than Queries. <span class="grad-text">It's Engineering.</span></h2>
+      <p class="section-sub">A tour of the techniques I reach for when working with PostgreSQL. Pick a file to see the code, sample output and why it matters.</p>
+    </header>
 
+    <div class="ide glass" data-reveal>
+      <div class="ide__bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="ide__path"><i class="fa-regular fa-folder-open" aria-hidden="true"></i> ~/keerthan/sql-workspace</span>
+        <span class="ide__engine"><i class="fa-solid fa-database" aria-hidden="true"></i> PostgreSQL</span>
+      </div>
 
-<!-- Footer -->
+      <div class="ide__body">
+        <aside class="ide__sidebar">
+          <p class="ide__label">Explorer</p>
+          <div class="ide__files" role="tablist" aria-label="SQL topics" aria-orientation="vertical" id="sql-tabs"></div>
+        </aside>
 
-<footer>
+        <div class="ide__main">
+          <div class="ide__tabs">
+            <span class="ide__tab is-active"><i class="fa-solid fa-file-code" aria-hidden="true"></i> <span id="sql-filename">01_complex_joins.sql</span></span>
+            <div class="ide__actions">
+              <button class="icon-btn" type="button" id="sql-replay" aria-label="Replay typing animation"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i></button>
+              <button class="icon-btn" type="button" id="sql-copy" aria-label="Copy query"><i class="fa-regular fa-copy" aria-hidden="true"></i></button>
+            </div>
+          </div>
 
-<h2>Keerthan</h2>
+          <div class="ide__editor" role="tabpanel" id="sql-panel" aria-labelledby="sql-tab-0" tabindex="0">
+            <div class="ide__gutter" id="sql-gutter" aria-hidden="true"></div>
+            <pre class="ide__code"><code id="sql-code"></code></pre>
+          </div>
 
-<p>© Keerthan. All rights reserved</p>
+          <div class="ide__output">
+            <div class="ide__output-head">
+              <span><i class="fa-solid fa-table" aria-hidden="true"></i> <span id="sql-output-label">Output</span></span>
+              <span class="muted">Illustrative sample data</span>
+            </div>
+            <div class="ide__output-body" id="sql-output"></div>
+          </div>
+        </div>
 
+        <aside class="ide__explain" aria-live="polite">
+          <p class="ide__label">What it does</p>
+          <h3 id="sql-explain-title">Complex JOIN operations</h3>
+          <p id="sql-explain-text"></p>
+          <ul class="ide__points" id="sql-explain-points"></ul>
+          <p class="ide__usage" id="sql-explain-usage"></p>
+        </aside>
+      </div>
+
+      <div class="ide__status">
+        <span><i class="fa-solid fa-code-branch" aria-hidden="true"></i> main</span>
+        <span id="sql-cursor">Ln 1, Col 1</span>
+        <span class="hide-sm">UTF-8</span>
+        <span class="hide-sm">SQL</span>
+        <span class="ide__status-ok"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> <span id="sql-status">Ready</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== DATA ENGINEERING ============================== -->
+<section id="data-engineering" class="section de" aria-labelledby="de-title">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <p class="kicker">05 — Data Engineering &amp; Analytics</p>
+      <h2 class="section-title" id="de-title">From raw source to <span class="grad-text">trusted insight.</span></h2>
+      <p class="section-sub">How I think about a batch pipeline. Hover, focus or tap a stage to see its purpose and the tools I use at each step.</p>
+    </header>
+
+    <div class="pipeline-wrap glass" data-reveal>
+      <div class="pipeline" id="pipeline" role="tablist" aria-label="ETL pipeline stages">
+        <button class="stage is-active" type="button" role="tab" aria-selected="true" aria-controls="stage-detail" data-stage="0">
+          <span class="stage__icon"><i class="fa-solid fa-server" aria-hidden="true"></i></span>
+          <span class="stage__name">Data Source</span>
+          <span class="stage__hint">OLTP · APIs · files</span>
+        </button>
+        <div class="flow flow--lg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button class="stage" type="button" role="tab" aria-selected="false" aria-controls="stage-detail" data-stage="1" tabindex="-1">
+          <span class="stage__icon"><i class="fa-solid fa-download" aria-hidden="true"></i></span>
+          <span class="stage__name">Extraction</span>
+          <span class="stage__hint">Pull &amp; stage</span>
+        </button>
+        <div class="flow flow--lg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button class="stage" type="button" role="tab" aria-selected="false" aria-controls="stage-detail" data-stage="2" tabindex="-1">
+          <span class="stage__icon"><i class="fa-solid fa-shuffle" aria-hidden="true"></i></span>
+          <span class="stage__name">Transformation</span>
+          <span class="stage__hint">Clean · validate · model</span>
+        </button>
+        <div class="flow flow--lg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button class="stage" type="button" role="tab" aria-selected="false" aria-controls="stage-detail" data-stage="3" tabindex="-1">
+          <span class="stage__icon"><i class="fa-solid fa-warehouse" aria-hidden="true"></i></span>
+          <span class="stage__name">Data Warehouse</span>
+          <span class="stage__hint">Facts &amp; dimensions</span>
+        </button>
+        <div class="flow flow--lg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button class="stage" type="button" role="tab" aria-selected="false" aria-controls="stage-detail" data-stage="4" tabindex="-1">
+          <span class="stage__icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+          <span class="stage__name">Analytics</span>
+          <span class="stage__hint">Reports · dashboards</span>
+        </button>
+      </div>
+
+      <div class="orchestrator" aria-hidden="true">
+        <span class="orchestrator__line"></span>
+        <span class="orchestrator__label"><i class="fa-solid fa-wind"></i> Orchestration &amp; automation — scheduling, retries &amp; dependencies <span class="chip chip--pro chip--xs">Apache Airflow</span> <span class="chip chip--pro chip--xs">n8n</span></span>
+      </div>
+
+      <div class="stage-detail" id="stage-detail" role="tabpanel">
+        <div class="stage-detail__main">
+          <p class="ide__label" id="stage-step">Stage 1 of 5</p>
+          <h3 id="stage-title">Data Source</h3>
+          <p id="stage-purpose"></p>
+        </div>
+        <div class="stage-detail__tech">
+          <p class="ide__label">Technology</p>
+          <ul class="chips" id="stage-tech"></ul>
+        </div>
+      </div>
+    </div>
+
+    <ul class="concepts" data-stagger>
+      <li class="concept glass spot" data-reveal><span class="concept__no">01</span><h3>Batch processing</h3><p>Processing data in scheduled chunks (hourly, nightly) — predictable, cost-efficient, and easy to reprocess when something goes wrong.</p></li>
+      <li class="concept glass spot" data-reveal><span class="concept__no">02</span><h3>ETL vs ELT</h3><p>ETL transforms before loading; ELT loads raw data first and transforms inside the warehouse with SQL, using its compute.</p></li>
+      <li class="concept glass spot" data-reveal><span class="concept__no">03</span><h3>Data transformation</h3><p>Cleaning, standardising, deduplicating and joining raw records into consistent, analysis-ready tables.</p></li>
+      <li class="concept glass spot" data-reveal><span class="concept__no">04</span><h3>Data quality</h3><p>Constraints, null and range checks, row-count reconciliation and validation rules that stop bad data before it reaches reports.</p></li>
+      <li class="concept glass spot" data-reveal><span class="concept__no">05</span><h3>Data modeling</h3><p>Normalized schemas for transactional integrity; star schemas with fact and dimension tables for fast analytics.</p></li>
+      <li class="concept glass spot" data-reveal><span class="concept__no">06</span><h3>Pipeline orchestration</h3><p>Expressing pipelines as DAGs with schedules, dependencies, retries and alerting — so they run without babysitting.</p></li>
+      <li class="concept glass spot concept--wide" data-reveal><span class="concept__no">07</span><h3>Data warehouse architecture</h3><p>Staging → core → mart layers that separate raw ingestion from cleaned, modeled and business-facing data, each with a clear contract.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== PROJECTS ============================== -->
+<section id="projects" class="section projects" aria-labelledby="projects-title">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <p class="kicker">06 — Projects</p>
+      <h2 class="section-title" id="projects-title">Things I've <span class="grad-text">built &amp; shipped.</span></h2>
+    </header>
+
+    <div class="projects__featured" data-stagger>
+      <article class="project glass tilt spot" data-reveal>
+        <div class="project__thumb">
+          <img src="images/project-makeup.webp" alt="Makeup artist booking platform home page with a Book Now call to action" width="1200" height="519" loading="lazy" decoding="async">
+          <span class="project__status"><span class="pulse-dot" aria-hidden="true"></span> Live</span>
+        </div>
+        <div class="project__body">
+          <h3>Makeup Artist Booking Platform</h3>
+          <p>A full-stack booking platform for a professional makeup artist, with bookings, a gallery, customer reviews and an admin area.</p>
+          <div class="project__challenges">
+            <p class="ide__label">Key technical work</p>
+            <ul>
+              <li>End-to-end booking workflows backed by a relational schema</li>
+              <li>Customer reviews and optimized database queries</li>
+              <li>Dynamic server-side rendering with Jinja templates</li>
+            </ul>
+          </div>
+          <ul class="tags" aria-label="Tech stack">
+            <li><i class="fa-brands fa-python" aria-hidden="true"></i> Python</li>
+            <li><i class="fa-solid fa-flask" aria-hidden="true"></i> Flask</li>
+            <li><i class="fa-solid fa-database" aria-hidden="true"></i> PostgreSQL</li>
+          </ul>
+          <div class="project__links">
+            <a class="btn btn--sm btn--primary" href="https://sushma-salian-makeup.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo</a>
+            <a class="btn btn--sm btn--outline" href="https://github.com/krtn4/sushma-salian" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CONTACT ============================== -->
+<section id="contact" class="section contact" aria-labelledby="contact-title">
+  <div class="contact__bg" aria-hidden="true"><span></span><span></span></div>
+  <div class="container">
+    <header class="section-head section-head--center" data-reveal>
+      <p class="kicker">07 — Contact</p>
+      <h2 class="section-title contact__title" id="contact-title">Have Data? <span class="grad-text">Let's Make It Valuable.</span></h2>
+      <p class="section-sub">Open to Database Administrator, SQL Developer, Data Analyst and Data Engineer roles. The fastest way to reach me is email.</p>
+    </header>
+
+    <ul class="contact__grid" data-stagger>
+      <li data-reveal>
+        <div class="contact-card glass spot">
+          <span class="contact-card__icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+          <span class="contact-card__label">Email</span>
+          <a class="contact-card__value" href="mailto:keerthansalian4@gmail.com">keerthansalian4@gmail.com</a>
+          <button class="contact-card__copy" type="button" data-copy="keerthansalian4@gmail.com"><i class="fa-regular fa-copy" aria-hidden="true"></i> <span>Copy</span></button>
+        </div>
+      </li>
+      <li data-reveal>
+        <a class="contact-card glass spot" href="https://www.linkedin.com/in/keerthan-salian-06236b21b/" target="_blank" rel="noopener noreferrer">
+          <span class="contact-card__icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+          <span class="contact-card__label">LinkedIn</span>
+          <span class="contact-card__value">Connect on LinkedIn</span>
+          <i class="fa-solid fa-arrow-up-right-from-square contact-card__go" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li data-reveal>
+        <a class="contact-card glass spot" href="https://github.com/krtn4" target="_blank" rel="noopener noreferrer">
+          <span class="contact-card__icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+          <span class="contact-card__label">GitHub</span>
+          <span class="contact-card__value">@krtn4</span>
+          <i class="fa-solid fa-arrow-up-right-from-square contact-card__go" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li data-reveal>
+        <a class="contact-card glass spot" href="resume/Keerthan_Resume_SD_DBA.pdf" download>
+          <span class="contact-card__icon"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i></span>
+          <span class="contact-card__label">Resume</span>
+          <span class="contact-card__value">Download PDF</span>
+          <i class="fa-solid fa-download contact-card__go" aria-hidden="true"></i>
+        </a>
+      </li>
+    </ul>
+
+    <div class="contact__cta" data-reveal>
+      <a class="btn btn--primary btn--lg" href="mailto:keerthansalian4@gmail.com">
+        <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Start a conversation
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a class="brand" href="#home" aria-label="Back to top">
+      <img class="brand__avatar" src="images/avatar-sm.webp" alt="" width="96" height="96">
+      <span class="brand__text">keerthan<span class="brand__dot">.</span><span class="brand__ext">sql</span></span>
+    </a>
+    <p class="footer__copy">© <span id="year">2026</span> Keerthan. Built with HTML, CSS &amp; vanilla JavaScript.</p>
+    <div class="footer__social">
+      <a href="https://github.com/krtn4" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      <a href="https://www.linkedin.com/in/keerthan-salian-06236b21b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+      <a href="mailto:keerthansalian4@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+    </div>
+  </div>
 </footer>
 
+<button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
-<script src="script.js"></script>
-
+<script src="script.js" defer></script>
 </body>
 </html>
